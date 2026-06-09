@@ -1,5 +1,6 @@
 # NHANES Sleep Quality 
 An analysis of what factors affect sleep quality using 2017-18 survey results. Covariates evaluated include body mass index (BMI), activity levels, diet quality, and blood pressure.
+
 NOTE: this example is meant to showcase the author's technical and analytical reasoning abilities only. Results do not represent peer-reviewed research findings and should not be interpreted as
 evidence for behavioral changes to improve sleep quality. 
 
