@@ -129,6 +129,6 @@ All tables referenced above are available as a single Word document and as indiv
 | Table 8 | Proportional-odds check: adjusted odds ratios at each cutpoint | [T8.csv](tables/T8.csv) |
 | Table 9a | Missing data among adults with a sleepiness answer and a valid Day 1 dietary recall | [T9a.csv](tables/T9a.csv) |
 | Table 9b | Adults included in vs. excluded from the analytic sample (weighted) | [T9b.csv](tables/T9b.csv) |
-| Table 10 | Exploratory tests of effect modification by sex and by age | [T10.csv](tables/T10.csv) |
+| Table 10 | Exploratory tests of effect modification/potential interaction by sex and by age | [T10.csv](tables/T10.csv) |
 
 **Figures:** [Forest plot](figures/nhanes_forest_plot.png), [BMI spline plot](figures/nhanes_bmi_spline_plot.png), [systolic BP spline plot](figures/nhanes_sbp_spline_plot.png)
