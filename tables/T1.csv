@@ -1,0 +1,8 @@
+"Step","Unweighted n","Excluded at this step","% of adults retained","Weighted N, millions"
+"All NHANES 2017-2018 participants","9,254","","",""
+"Adults (age 18 or older)","5,856","3,398","100.0",""
+"Answered the daytime sleepiness question (SLQ120)","5,844","12","99.8",""
+"Valid Day 1 dietary recall (WTDRD1 > 0)","4,975","869","85.0","247.1"
+"Valid HEI-2020 diet quality score","4,970","5","84.9","247.0"
+"Known race/ethnicity","4,970","0","84.9","247.0"
+"Complete data on all model variables (analytic sample)","4,104","866","70.1","211.4"
