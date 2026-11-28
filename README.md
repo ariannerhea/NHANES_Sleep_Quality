@@ -109,3 +109,26 @@ Of 10 tests of effect modification, only **BMI x age** remained significant afte
 5. **Try alternative sleep outcomes** (sleep duration, trouble sleeping, and other SLQ items) to check that findings are not specific to the daytime sleepiness question.
 6. **Handle missing data formally,** for example with multiple imputation for income-to-poverty ratio, and check whether results change.
 7. **Change the proportional-odds assumption for income and race/ethnicity** with a partial proportional-odds model, since the cutpoint checks suggest the effects differ across levels of sleepiness.
+
+## Appendix: Tables
+
+All tables referenced above are available as a single Word document and as individual CSV files in the `tables/` folder.
+
+**Full set:** [nhanes_sleep_tables.docx](tables/nhanes_sleep_tables.docx) (all 12 tables, with titles and footnotes)
+
+| Table | Description | CSV |
+|---|---|---|
+| Table 1 | Participant flow: construction of the analytic sample | [T1.csv](tables/T1.csv) |
+| Table 2 | Weighted characteristics of U.S. adults by frequency of daytime sleepiness | [T2.csv](tables/T2.csv) |
+| Table 3 | Crude and adjusted odds ratios for each predictor | [T3.csv](tables/T3.csv) |
+| Table 4 | Omnibus (joint) test for each variable in the adjusted model | [T4.csv](tables/T4.csv) |
+| Table 5 | Predicted probability of frequent daytime sleepiness at selected predictor values | [T5.csv](tables/T5.csv) |
+| Table 6 | Multiple-testing adjustment (Holm and FDR) for the five main predictors | [T6.csv](tables/T6.csv) |
+| Table 7a | Sensitivity of adjusted odds ratios (per 1 SD) to analytic choices | [T7a.csv](tables/T7a.csv) |
+| Table 7b | Functional form of BMI and systolic blood pressure: linear term vs. natural spline | [T7b.csv](tables/T7b.csv) |
+| Table 8 | Proportional-odds check: adjusted odds ratios at each cutpoint | [T8.csv](tables/T8.csv) |
+| Table 9a | Missing data among adults with a sleepiness answer and a valid Day 1 dietary recall | [T9a.csv](tables/T9a.csv) |
+| Table 9b | Adults included in vs. excluded from the analytic sample (weighted) | [T9b.csv](tables/T9b.csv) |
+| Table 10 | Exploratory tests of effect modification by sex and by age | [T10.csv](tables/T10.csv) |
+
+**Figures:** [Forest plot](figures/nhanes_forest_plot.png), [BMI spline plot](figures/nhanes_bmi_spline_plot.png), [systolic BP spline plot](figures/nhanes_sbp_spline_plot.png)
